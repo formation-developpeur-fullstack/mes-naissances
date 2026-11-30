@@ -1,0 +1,9 @@
+
+body {
+    background: #0D2E4D;
+    height: 100vh;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
