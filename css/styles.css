@@ -1,29 +1,9 @@
-.center {
-    text-align: center;
-}
+
 body {
     background: #0D2E4D;
-    color: #fff;
-    margin: 0;
     height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 18px;
-    gap: 30px;
 }
 
-.logo {
-    text-decoration: none;
+.uppercase {
     text-transform: uppercase;
-}
-
-.autor {
-    text-decoration: none;
-
-}
-
-.white {
-    color: #fff;
 }
